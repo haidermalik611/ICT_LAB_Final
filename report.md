@@ -31,7 +31,6 @@ Served locally using `python -m http.server 8000` and inspected in Browser DevTo
 If the HTTP server were stopped or unreachable, the browser would fail to connect at all and show a connection error (no HTTP status code). Receiving `404 Not Found` proves the Python server **is running**, received the browser's request, checked the folder, and sent back a valid HTTP response explaining that the specific requested file does not exist.
 
 ### Screenshots
-*(Save your two DevTools Network tab screenshots inside the `screenshots/` folder with these filenames so GitHub renders them automatically:)*
 
 ![200 OK Network Request](screenshots/200_ok.png)
 
