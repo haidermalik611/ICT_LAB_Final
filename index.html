@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Computer Lab Help Desk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="helpdesk-icon.svg" alt="Campus Lab Help Desk icon">
+      <div>
+        <h1>Campus Computer Lab Help Desk</h1>
+        <p>Centralized support page for CS-117 Lab A &amp; Lab B devices (fictional demo data)</p>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>About This Help Desk</h2>
+        <p>
+          Welcome to the Campus Computer Lab Help Desk. This page gives students and staff
+          one simple place to check how to report broken computers, printers, or network
+          issues so technicians can respond faster and keep lab records accurate.
+        </p>
+      </section>
+
+      <section>
+        <h2>How to Report a Problem</h2>
+        <ol>
+          <li><strong>Find the Device ID</strong> sticker on the equipment (for example, <code>D203</code> or <code>D206</code>).</li>
+          <li><strong>Note the exact issue</strong> you see (e.g., no power, paper jam, no internet, missing software).</li>
+          <li><strong>Include your location</strong> (such as Lab A, Seat 12) and a brief urgency level (Low / Medium / High).</li>
+          <li><strong>Send your report</strong> using the fictional lab contact details below or speak directly to the lab assistant on duty.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Common Issues &amp; Expected Response</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Issue Type</th>
+              <th>Example</th>
+              <th>Who Handles It</th>
+              <th>Typical Response</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Hardware / Power</td>
+              <td>Desktop will not turn on</td>
+              <td>Lab Technician</td>
+              <td>Same day</td>
+            </tr>
+            <tr>
+              <td>Printer Fault</td>
+              <td>Paper jam or empty toner</td>
+              <td>Lab Assistant</td>
+              <td>Within 2 hours</td>
+            </tr>
+            <tr>
+              <td>Network / Router</td>
+              <td>No internet on lab PC</td>
+              <td>Campus IT Team</td>
+              <td>Within 1 hour</td>
+            </tr>
+            <tr>
+              <td>Software / Login</td>
+              <td>Missing Python or SQLite tool</td>
+              <td>Lab Engineer</td>
+              <td>Within 4 hours</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="contact-box">
+        <h2>Fictional Support Contact</h2>
+        <p><strong>Email:</strong> helpdesk@campuslab.example (fictional demo address)</p>
+        <p><strong>Help Desk Window:</strong> Room B-104 &middot; Monday&ndash;Friday, 8:30 AM &ndash; 4:30 PM</p>
+        <p><strong>Tip:</strong> Never share real passwords in a help desk message or email.</p>
+      </section>
+
+      <section>
+        <h2>Lab 06 / Task 1 Browser Test</h2>
+        <p>
+          Open DevTools &rarr; <strong>Network</strong> tab and reload this page to observe
+          <code>200 OK</code> for <code>index.html</code>, <code>style.css</code>, and <code>helpdesk-icon.svg</code>.
+          Click the link below to trigger an intentional <code>404 Not Found</code>:
+        </p>
+        <a class="test-link" href="missing-resource.html">Test Intentional 404 (missing-resource.html)</a>
+      </section>
+    </main>
+
+    <footer>
+      CS-117 Introduction to ICT &middot; Open-Ended Lab Demo &middot; Fictional Data Only
+    </footer>
+  </div>
+</body>
+</html>

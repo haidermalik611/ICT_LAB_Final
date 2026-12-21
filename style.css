@@ -1,0 +1,118 @@
+/* Campus Computer Lab Help Desk — Simple Stylesheet (Task 1) */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #1f2937;
+  line-height: 1.6;
+  padding: 24px 16px;
+}
+
+.container {
+  max-width: 820px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+header {
+  background-color: #1b365d;
+  color: #ffffff;
+  padding: 24px 28px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+header img {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+}
+
+header h1 {
+  font-size: 1.55rem;
+  margin-bottom: 4px;
+}
+
+header p {
+  font-size: 0.95rem;
+  color: #dbeafe;
+}
+
+main {
+  padding: 24px 28px;
+}
+
+section {
+  margin-bottom: 24px;
+}
+
+h2 {
+  color: #1b365d;
+  font-size: 1.2rem;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+ol {
+  margin-left: 22px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+  font-size: 0.94rem;
+}
+
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: 9px 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #eef2f7;
+  color: #1b365d;
+}
+
+.contact-box {
+  background-color: #eff6ff;
+  border-left: 4px solid #1b365d;
+  padding: 12px 16px;
+  border-radius: 4px;
+}
+
+.test-link {
+  display: inline-block;
+  margin-top: 6px;
+  color: #b45309;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+footer {
+  background-color: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+  padding: 14px 28px;
+  font-size: 0.85rem;
+  color: #64748b;
+  text-align: center;
+}
